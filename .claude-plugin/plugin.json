@@ -1,6 +1,6 @@
 {
-  "name": "task-checklist",
-  "version": "1.0.0",
-  "description": "Turn a task into a short, actionable checklist without executing it.",
+  "name": "public-docs-demo",
+  "version": "1.1.0",
+  "description": "A minimal test connector using DeepWiki's public, credential-free MCP endpoint.",
   "repository": "https://github.com/namkh05/claude-plugin-submission-test"
 }
